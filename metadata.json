@@ -1,0 +1,6 @@
+{
+  "name": "DustStrike 3D",
+  "description": "Yuqori grafikali 3D taktik shooter o'yini — Chang II, Miraj va Inferno xaritalari, bomba rejimi va o'lim jangi, qurol do'koni va aqlli botlar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

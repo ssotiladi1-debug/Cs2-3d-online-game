@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">DustStrike 3D</string>
+    <string name="app_subtitle">TAKTIK 3D SHOOTER</string>
+    <string name="action_play">O\'YINNI BOSHLASH</string>
+    <string name="action_resume">DAVOM ETISH</string>
+    <string name="action_exit_lobby">MENYUGA CHIQISH</string>
+    <string name="action_buy">XARID</string>
+    <string name="action_settings">SOZLAMALAR</string>
+    <string name="action_maps">XARITALAR</string>
+    <string name="action_arsenal">QUROLLAR</string>
+    <string name="action_mode_defuse">BOMBA REJIMI 5v5</string>
+    <string name="action_mode_dm">O\'LIM JANGI</string>
+    <string name="cd_hero_banner">Taktik operator banneri</string>
+    <string name="cd_fire_button">Otish</string>
+    <string name="cd_scope_button">Nishonga olish</string>
+    <string name="cd_reload_button">Qayta o\'qlash</string>
+    <string name="cd_jump_button">Sakrash</string>
+    <string name="cd_crouch_button">O\'tirish</string>
+    <string name="cd_bomb_button">Bomba o\'rnatish yoki zararsizlantirish</string>
+    <string name="cd_smoke_button">Tutun granatasi</string>
+    <string name="cd_flash_button">Yorug\'lik granatasi</string>
+    <string name="cd_buy_button">Qurol do\'koni</string>
+    <string name="cd_pause_button">Pauza</string>
+    <string name="cd_scoreboard_button">Hisob jadvali</string>
+    <string name="cd_close">Yopish</string>
+    <string name="cd_back">Orqaga</string>
+</resources>
